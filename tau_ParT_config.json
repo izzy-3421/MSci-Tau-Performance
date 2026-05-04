@@ -1,0 +1,54 @@
+{
+    "exp_name": "tau_PUPPI_ParticleTransformer",
+
+    "num_constituents": 12,
+    "input_dim": 17,
+
+    "model": {
+        "embed_dim": 96,
+        "num_heads": 6,
+        "num_layers": 5,
+        "num_cls_layers": 2,
+        "dropout": 0.2,
+        "num_classes": 1
+    },
+
+    "training": {
+        "batch_size": 512,
+        "epochs": 200,
+        "restart": false,
+
+        "wandb_run_path": null,
+        "wandb_dir": "wandb",
+        "last_epoch_in_prev_run": 0,
+        "log_freq": 10,
+
+        "data": {
+            "pf_data_path": "/rds/general/user/al3622/home/tau-analysis/tau-analysis/l1_tau_training_data_pf_qcd.npz",
+            "puppi_data_path": "/rds/general/user/al3622/home/tau-analysis/tau-analysis/l1_tau_training_data_puppi1_qcd.npz",
+            "val_split": 0.2,
+            "match_mode": "size_and_ratio",
+            "num_workers": 0,
+            "use_dataset": "puppi"
+        },
+
+        "optimiser": {
+            "lr": 3e-4,
+            "weight_decay": 5e-4
+        },
+
+        "scheduler": {
+            "warmup_epochs": 5,
+            "total_epochs": 200,
+            "min_lr": 1e-6,
+            "red_fac": 0.5
+        }
+    },
+
+    "wandb": {
+        "entity": "al3622",
+        "project": "L1-TauTagging-ParT",
+        "artifact_name": "tau_part_model",
+        "ckpt_type": "v1"
+    }
+}

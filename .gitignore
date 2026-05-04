@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv/
+venv_tau/
+
+# Data / models
+*.npz
+*.pth
+
+# Logs / outputs
+logs/
+wandb/
+*.png
+
+.ipynb_checkpoints/
+

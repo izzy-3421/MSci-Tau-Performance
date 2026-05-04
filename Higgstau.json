@@ -1,0 +1,110 @@
+{
+    "file_pattern": "/vols/cms/jleonhol/l1ds/samples/phase2_msc/htt/*.root",
+    "tree_name": "Events",
+    "max_events": null,
+    "matching_cone_size": 0.4,
+    "gen": {
+        "collection_name": "GenPart",
+        "pt_cut": 25.0,
+        "eta_cut": 2.4,
+        "pdfIds": [15, -15]
+    },
+    "offline": {
+        "collection_name": "Tau",
+        "tagger_name":"rawDeepTau2018v2p5VSjet",
+        "id_vs_jet": "idDeepTau2018v2p5VSjet",
+        "id_vs_mu":  "idDeepTau2018v2p5VSmu",
+        "id_vs_e":   "idDeepTau2018v2p5VSe",
+        "vs_jet_cut": 5,   
+        "vs_mu_cut":  1,
+        "vs_e_cut":   2,
+        "pt_cut": 25.0,
+        "eta_cut": 2.4
+    },
+    "l1": {
+        "collection_name": "L1nnPuppiTau",
+        "tagger_name": "id",
+        "id_loose_nn": "passLooseNN",
+        "id_tight_nn": "passTightNN",
+        "charge": "charge",
+        "pt_cut": 25.0,
+        "eta_cut": 2.4
+    },
+    "l1_ng": {
+        "collection_name": "L1puppiJetSC4NG",
+        "tagger_name": "tau_pTagScore",
+        "pt_cut": 25.0,
+        "eta_cut": 2.4,
+        "tau_score_cut": 0.6,
+        "anti_tau_score": "tau_nTagScore",
+        "anti_tau_max": 0.4,
+        "jet_pt_cut": 20.0
+    },
+    "l1_pf": {"collection_name": "L1ExtPf","pt_cut": 0.0,
+        "eta_cut": 2.4,
+        "tau_score_cut": 0.6,
+        "anti_tau_score": "tau_nTagScore",
+        "anti_tau_max": 0.4,
+        "jet_pt_cut": 20.0},
+    "l1barrelextpuppi": {"collection_name":"L1ExtPuppi","pt_cut": 0.0,
+        "eta_cut": 2.4,
+        "jet_pt_cut": 20.0,
+        "jet_eta_cut": 2.4},
+
+    "QCD_background": {
+    "QCD_Pt-20To30": {
+      "file_pattern": "/vols/cms/jleonhol/l1ds/samples/phase2_msc/QCD_Pt-20To30/*.root",
+      "tree_name": "Events",
+      "max_events": null,
+      "weight": 4.329e8
+    },
+    "QCD_Pt-30To50": {
+      "file_pattern": "/vols/cms/jleonhol/l1ds/samples/phase2_msc/QCD_Pt-30To50/*.root",
+      "tree_name": "Events",
+      "max_events": null,
+      "weight": 1.172e8
+    },
+    "QCD_Pt-50To80": {
+      "file_pattern": "/vols/cms/jleonhol/l1ds/samples/phase2_msc/QCD_Pt-50To80/*.root",
+      "tree_name": "Events",
+      "max_events": null,
+      "weight": 1.749e7
+    },
+    "QCD_Pt-80To120": {
+      "file_pattern": "/vols/cms/jleonhol/l1ds/samples/phase2_msc/QCD_Pt-80To120/*.root",
+      "tree_name": "Events",
+      "max_events": null,
+      "weight": 2.657e6
+    },
+    "QCD_Pt-120To170": {
+      "file_pattern": "/vols/cms/jleonhol/l1ds/samples/phase2_msc/QCD_Pt-120To170/*.root",
+      "tree_name": "Events",
+      "max_events": null,
+      "weight": 4.678e5
+    },
+    "QCD_Pt-170To300": {
+      "file_pattern": "/vols/cms/jleonhol/l1ds/samples/phase2_msc/QCD_Pt-170To300/*.root",
+      "tree_name": "Events",
+      "max_events": null,
+      "weight": 1.203e5
+    },
+    "QCD_Pt-300To470": {
+      "file_pattern": "/vols/cms/jleonhol/l1ds/samples/phase2_msc/QCD_Pt-300To470/*.root",
+      "tree_name": "Events",
+      "max_events": null,
+      "weight": 8157
+    },
+    "QCD_Pt-470To600": {
+      "file_pattern": "/vols/cms/jleonhol/l1ds/samples/phase2_msc/QCD_Pt-470To600/*.root",
+      "tree_name": "Events",
+      "max_events": null,
+      "weight": 683.1
+    },
+    "QCD_Pt-600ToInf": {
+      "file_pattern": "/vols/cms/jleonhol/l1ds/samples/phase2_msc/QCD_Pt-600ToInf/*.root",
+      "tree_name": "Events",
+      "max_events": null,
+      "weight": 241
+    }
+  }
+}
